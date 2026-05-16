@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Do NOT ignore the .gitignore file itself
+!.gitignore
+
+# Do NOT ignore the README
+!README.MD
+
+# Do NOT ignore your notebook
+!road accident.ipynb
